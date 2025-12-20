@@ -16,3 +16,14 @@
     }
   }
 }
+
+/* WhatsApp link styling */
+.whatsapp-contact-link {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+  
+  &:hover {
+    color: #f9bf29;
+  }
+}

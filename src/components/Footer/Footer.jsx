@@ -98,6 +98,20 @@ const Footer = () => {
                       </a>
                     </div>
                   </li>
+                  <li className="footer-item">
+                    <div className="icon-text">
+                      <span className="fa fa-brands fa-whatsapp text-primary"></span>
+                      <p>
+                        <a 
+                          href="https://wa.me/919978558058?text=Hello!%20I%20am%20interested%20in%20your%20ceramic%20tiles." 
+                          target="_blank" 
+                          rel="noopener noreferrer"
+                        >
+                          +91 99785 58058
+                        </a>
+                      </p>
+                    </div>
+                  </li>
                 </ul>
               </div>
             </div>
