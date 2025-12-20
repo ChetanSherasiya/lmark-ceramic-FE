@@ -7,6 +7,7 @@ const ContactForm = () => {
     fname: "",
     lname: "",
     email: "",
+    phone: "",
     message: "",
   });
 
@@ -39,6 +40,7 @@ const ContactForm = () => {
       const templateParams = {
         from_name: `${formData.fname} ${formData.lname}`,
         from_email: formData.email,
+        from_phone: formData.phone,
         message: formData.message,
         to_name: "Lmark Ceramic Team",
         year: new Date().getFullYear(),
@@ -49,7 +51,7 @@ const ContactForm = () => {
 
       // Success
       setStatus({ loading: false, success: true, error: null });
-      setFormData({ fname: "", lname: "", email: "", message: "" });
+      setFormData({ fname: "", lname: "", email: "", phone: "", message: "" });
 
       // Reset success message after 5 seconds
       setTimeout(() => {
@@ -115,6 +117,19 @@ const ContactForm = () => {
           id="email"
           className="form-control"
           value={formData.email}
+          onChange={handleChange}
+          disabled={status.loading}
+          required />
+      </div>
+      <div className="form-group">
+        <label className="text-black" htmlFor="phone">Phone number</label>
+        <input
+          type="tel"
+          name="phone"
+          id="phone"
+          className="form-control"
+          placeholder="+91 XXXXX XXXXX"
+          value={formData.phone}
           onChange={handleChange}
           disabled={status.loading}
           required />
