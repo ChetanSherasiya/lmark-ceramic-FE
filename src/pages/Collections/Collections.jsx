@@ -1,16 +1,92 @@
-import { Helmet } from "react-helmet-next";
+import SEOHelmet from "../../components/SEOHelmet/SEOHelmet";
 import SectionHeader from "../../components/SectionHeader/SectionHeader";
 
 const Collections = () => {
+  // Product Collection Schema
+  const productCollectionSchema = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Ceramic Tiles Collections",
+    "description": "Premium ceramic, porcelain, and GVT/PGVT tiles collections from LMark Ceramic",
+    "itemListElement": [
+      {
+        "@type": "Product",
+        "position": 1,
+        "name": "Wall Tiles",
+        "description": "Modern and classic wall tiles with unique textures, patterns, and finishes for kitchens, bathrooms, and feature walls",
+        "category": "Ceramic Tiles",
+        "brand": {
+          "@type": "Brand",
+          "name": "LMark Ceramic"
+        },
+        "manufacturer": {
+          "@type": "Organization",
+          "name": "LMark Ceramic"
+        },
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/NewCondition"
+        }
+      },
+      {
+        "@type": "Product",
+        "position": 2,
+        "name": "Porcelain Tiles",
+        "description": "Premium porcelain tiles engineered for strength, stability, and long-term performance with natural looks and exceptional durability",
+        "category": "Porcelain Tiles",
+        "brand": {
+          "@type": "Brand",
+          "name": "LMark Ceramic"
+        },
+        "manufacturer": {
+          "@type": "Organization",
+          "name": "LMark Ceramic"
+        },
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/NewCondition"
+        }
+      },
+      {
+        "@type": "Product",
+        "position": 3,
+        "name": "GVT/PGVT Tiles",
+        "description": "High-quality GVT/PGVT tiles with digital glazed technology, glossy and matte options for premium interiors",
+        "category": "Vitrified Tiles",
+        "brand": {
+          "@type": "Brand",
+          "name": "LMark Ceramic"
+        },
+        "manufacturer": {
+          "@type": "Organization",
+          "name": "LMark Ceramic"
+        },
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/NewCondition"
+        }
+      }
+    ]
+  };
+
   return (
     <>
-      <Helmet>
-        <title>Collections | Lmark Ceramic</title>
-        <meta
-          name="description"
-          content="Explore our exclusive collection of Wall, Porcelain, and GVT/PGVT tiles. Find the perfect design to elevate your home or office interiors."
-        />
-      </Helmet>
+      <SEOHelmet
+        title="Tile Collections - Wall, Porcelain & GVT/PGVT Tiles in India"
+        description="Explore LMark Ceramic's exclusive collection of wall tiles, porcelain tiles, and GVT/PGVT tiles. Premium designs for residential and commercial spaces across India. Find the perfect tiles in Morbi, Gujarat."
+        keywords="ceramic tiles collection, wall tiles India, porcelain tiles Gujarat, GVT tiles Morbi, PGVT tiles collection, vitrified tiles India, floor tiles designs, bathroom tiles, kitchen tiles, tiles catalogue"
+        breadcrumbs={[
+          { name: "Home", url: "/" },
+          { name: "Collections", url: "/collections" }
+        ]}
+        structuredData={productCollectionSchema}
+      />
       {/* Hero Section */}
       <div className="hero">
 				<div className="container">
@@ -82,7 +158,7 @@ const Collections = () => {
               <div className="img-wrap">
                 <img
                   src="/assets/images/collections/wall/wall-tile-1.jpg"
-                  alt="Wall Tiles"
+                  alt="Premium wall tiles collection - LMark Ceramic Morbi Gujarat"
                   className="img-fluid"
                 />
               </div>
@@ -97,9 +173,9 @@ const Collections = () => {
           <div className="row justify-content-between">
             <div className="col-lg-7 mb-5 mb-lg-0">
               <div className="imgs-grid">
-                <div className="grid grid-1"><img src="/assets/images/collections/porcelain/porcelain-tile-2.jpg" alt="Untree.co" /></div>
-                <div className="grid grid-2"><img src="/assets/images/collections/porcelain/porcelain-tile-1.jpg" alt="Untree.co" /></div>
-                <div className="grid grid-3"><img src="/assets/images/collections/porcelain/porcelain-tile-3.jpg" alt="Untree.co" /></div>
+                <div className="grid grid-1"><img src="/assets/images/collections/porcelain/porcelain-tile-2.jpg" alt="Premium porcelain tiles India - LMark Ceramic" /></div>
+                <div className="grid grid-2"><img src="/assets/images/collections/porcelain/porcelain-tile-1.jpg" alt="Durable porcelain floor tiles Gujarat" /></div>
+                <div className="grid grid-3"><img src="/assets/images/collections/porcelain/porcelain-tile-3.jpg" alt="Modern porcelain tiles collection Morbi" /></div>
               </div>
             </div>
             <div className="col-lg-5 ps-lg-5">
@@ -171,7 +247,7 @@ const Collections = () => {
               <div className="img-wrap">
                 <img
                   src="/assets/images/collections/gvt-pgvt/gvt-tile-2.jpg"
-                  alt="Why Choose Lmark Ceramic"
+                  alt="GVT PGVT tiles collection - Premium vitrified tiles Morbi Gujarat India"
                   className="img-fluid"
                 />
               </div>
