@@ -1,16 +1,52 @@
-import { Helmet } from "react-helmet-next";
+import SEOHelmet from "../../components/SEOHelmet/SEOHelmet";
 import SectionHeader from "../../components/SectionHeader/SectionHeader";
 
 const About = () => {
+  // Organization Schema for About Page
+  const organizationSchema = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "LMark Ceramic",
+    "alternateName": "Lmark Ceramic",
+    "url": "https://www.lmarkceramic.in",
+    "logo": "https://www.lmarkceramic.in/favicon.svg",
+    "description": "LMark Ceramic is a trusted ceramic tiles trading company in Morbi, Gujarat, offering high-quality ceramic, porcelain, GVT/PGVT, and wall tiles for modern and classic interiors across India.",
+    "foundingLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Morbi",
+        "addressRegion": "Gujarat",
+        "addressCountry": "IN"
+      }
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "India"
+    },
+    "knowsAbout": [
+      "Ceramic Tiles",
+      "Porcelain Tiles",
+      "Vitrified Tiles",
+      "GVT Tiles",
+      "PGVT Tiles",
+      "Wall Tiles",
+      "Floor Tiles"
+    ]
+  };
+
   return (
     <>
-      <Helmet>
-        <title>About Us | Lmark Ceramic</title>
-        <meta
-          name="description"
-          content="Learn more about Lmark Ceramic, a leading provider of high-quality ceramic and porcelain tiles. Dedicated to innovation, style, and durability."
-        />
-      </Helmet>
+      <SEOHelmet
+        title="About Us - Premium Ceramic Tiles Supplier in Morbi, Gujarat"
+        description="Learn about LMark Ceramic, a leading ceramic tiles trading company in Morbi, Gujarat. We offer high-quality ceramic, porcelain, and GVT/PGVT tiles across India with dedication to innovation, style, and durability."
+        keywords="about LMark Ceramic, ceramic tiles supplier Morbi, tiles trading company Gujarat, porcelain tiles India, GVT tiles supplier, PGVT tiles trader, Morbi tiles manufacturer"
+        breadcrumbs={[
+          { name: "Home", url: "/" },
+          { name: "About Us", url: "/about" }
+        ]}
+        structuredData={organizationSchema}
+      />
 
       {/* Hero Section */}
       <div className="hero">
@@ -82,7 +118,7 @@ const About = () => {
               <div className="img-wrap">
                 <img
                   src="/assets/images/img-grid-7.jpg"
-                  alt="Why Choose Lmark Ceramic"
+                  alt="Premium ceramic tiles supplier in Morbi, Gujarat - LMark Ceramic"
                   className="img-fluid"
                 />
               </div>
@@ -97,9 +133,9 @@ const About = () => {
           <div className="row justify-content-between">
             <div className="col-lg-7 mb-5 mb-lg-0">
               <div className="imgs-grid">
-                <div className="grid grid-1"><img src="/assets/images/tiles-anderson-articleLarge.png" alt="Untree.co" /></div>
-                <div className="grid grid-2"><img src="/assets/images/img-grid-6.jpg" alt="Untree.co" /></div>
-                <div className="grid grid-3"><img src="/assets/images/why-choose-us-img.jpg" alt="Untree.co" /></div>
+                <div className="grid grid-1"><img src="/assets/images/tiles-anderson-articleLarge.png" alt="Ceramic tiles collection showcase" /></div>
+                <div className="grid grid-2"><img src="/assets/images/img-grid-6.jpg" alt="Modern GVT tiles design" /></div>
+                <div className="grid grid-3"><img src="/assets/images/why-choose-us-img.jpg" alt="Premium porcelain tiles India" /></div>
               </div>
             </div>
             <div className="col-lg-5 ps-lg-5">

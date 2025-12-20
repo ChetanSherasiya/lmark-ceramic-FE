@@ -1,17 +1,49 @@
-import { Helmet } from "react-helmet-next";
+import SEOHelmet from "../../components/SEOHelmet/SEOHelmet";
 import SectionHeader from "../../components/SectionHeader/SectionHeader";
 import ContactForm from "../../components/ContactForm/ContactForm";
 
 const Contact = () => {
+  // Contact Page Schema
+  const contactPageSchema = {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact LMark Ceramic",
+    "description": "Get in touch with LMark Ceramic for premium ceramic tiles inquiries in Morbi, Gujarat, India",
+    "mainEntity": {
+      "@type": "LocalBusiness",
+      "name": "LMark Ceramic",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Morbi",
+        "addressRegion": "Gujarat",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "22.8173",
+        "longitude": "70.8378"
+      },
+      "email": "lmarkceramicmorbi@gmail.com",
+      "telephone": ["+91-99785-58058", "+91-88661-05911"],
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      }
+    }
+  };
+
   return (
     <>
-      <Helmet>
-        <title>Contact Us | Lmark Ceramic</title>
-        <meta
-          name="description"
-          content="Get in touch with Lmark Ceramic for inquiries about our premium tile collections. We are here to assist you with your interior design needs."
-        />
-      </Helmet>
+      <SEOHelmet
+        title="Contact Us - LMark Ceramic Tiles Supplier Morbi, Gujarat"
+        description="Contact LMark Ceramic for premium ceramic, porcelain, and GVT/PGVT tiles inquiries. Located in Morbi, Gujarat. Email: lmarkceramicmorbi@gmail.com | Phone: +91-99785-58058"
+        keywords="contact LMark Ceramic, ceramic tiles supplier contact, Morbi tiles contact, Gujarat tiles enquiry, tiles supplier phone number, ceramic tiles Morbi address"
+        breadcrumbs={[
+          { name: "Home", url: "/" },
+          { name: "Contact Us", url: "/contact" }
+        ]}
+        structuredData={contactPageSchema}
+      />
       <div className="hero">
 				<div className="container">
 					<div className="row justify-content-between">
@@ -33,7 +65,7 @@ const Contact = () => {
           <div className="row justify-content-center">
             <div className="col-md-10 col-lg-10 pb-4">
               <div className="row mb-5">
-                <div className="col-12 col-md-6 col-lg-4 mb-3 mb-lg-0">
+                {/* <div className="col-12 col-md-6 col-lg-4 mb-3 mb-lg-0">
                   <div className="service no-shadow align-items-center link horizontal d-flex active" data-aos="fade-left" data-aos-delay="0">
                     <div className="service-icon color-1 mb-4">
                       <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" className="bi bi-geo-alt-fill" viewBox="0 0 16 16">
@@ -44,7 +76,7 @@ const Contact = () => {
                       <p>601, Ram Villa Apartment, Ravapar Road, Morbi, Gujarat, India - 363641</p>
                     </div> 
                   </div> 
-                </div>
+                </div> */}
 
                 <div className="col-12 col-md-6 col-lg-4 mb-3 mb-lg-0">
                   <div className="service no-shadow align-items-center link horizontal d-flex active" data-aos="fade-left" data-aos-delay="0">
@@ -67,7 +99,7 @@ const Contact = () => {
                       </svg>
                     </div> 
                     <div className="service-contents">
-                      <p>+91 99785 58058</p>
+                      <p><span>+91 99785 58058</span><br /><span>+91 88661 05911</span></p>
                     </div> 
                   </div>
                 </div>

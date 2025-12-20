@@ -70,7 +70,7 @@ const Footer = () => {
               <div className="col-12 col-md-6">
                 <h5 className="footer-title">CONTACT</h5>
                 <ul className="list-unstyled footer-contact">
-                  <li className="footer-item">
+                  {/* <li className="footer-item">
                     <div className="icon-text">
                       <span className="fa fa-solid fa-location-dot text-primary"></span>
                       <p>
@@ -79,11 +79,15 @@ const Footer = () => {
                         Morbi, Gujarat, India - 363641
                       </p>
                     </div>
-                  </li>
+                  </li> */}
                   <li className="footer-item">
                     <div className="icon-text">
                       <span className="fa fa-solid fa-phone text-primary"></span>
-                      <a href="tel:+919876543210">+91 99785 58058</a>
+                      <p>
+                        <a href="tel:+919978558058">+91 99785 58058</a>
+                        <br />
+                        <a href="tel:+918866105911">+91 88661 05911</a>
+                      </p>
                     </div>
                   </li>
                   <li className="footer-item">
